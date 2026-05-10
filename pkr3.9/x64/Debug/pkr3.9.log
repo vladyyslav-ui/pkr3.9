@@ -1,0 +1,4 @@
+﻿  pkr3.9.cpp
+C:\Users\epicp\source\pkr\pkr3.9\pkr3.9\pkr3.9.cpp(128,53): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\epicp\source\pkr\pkr3.9\pkr3.9\pkr3.9.cpp(211,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  pkr3.9.vcxproj -> C:\Users\epicp\source\pkr\pkr3.9\x64\Debug\pkr3.9.exe
